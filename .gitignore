@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.claude/settings.local.json
+
+# Données personnelles de consommation et journaux : jamais versionnés
+mesures/*.json
+*.log
