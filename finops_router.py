@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 HOOKS_DIR = ROOT / "router_hook"
-MARKER = "FinOps/router_hook/"
+MARKER = (ROOT / "router_hook").as_posix() + "/"
 CLAUDE_DIR = Path.home() / ".claude"
 SETTINGS = CLAUDE_DIR / "settings.json"
 FINOPS_DIR = CLAUDE_DIR / "finops"
