@@ -1,0 +1,8 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "False positive: Unicode box-drawing characters in README ASCII diagram misidentified as sidekiq-secret"
+paths = []
+stopwords = []
+regexes = ["cafebabe:deadbeef"]
